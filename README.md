@@ -6,14 +6,14 @@
 
 ### ✧ currently
 - Building event-driven backend systems for real-time video and audio pipelines
-- Optimizing AI costs by replacing expensive LLM calls with heuristic approaches and task-specific models like RT-DETR
+- Exploring RT-DETR and other task-specific models as a cheaper alternative to multimodal LLMs
 - Working with distributed systems, stream processing and cloud infrastructure
 
 ### ✧ outside of work
 - Making little games in Go — [santa-claws](https://github.com/hoxhaava/santa-claws)
-- Pattern recognition is my thing. Repetition, not so much — hence my love for automation.
-- Support main in League of Legends (will work for praise)
-- Chess and strategy games — overthinking recreationally
+- Pattern recognition is my thing. Repetition, not so much —> hence my love for automation.
+- Support main in League of Legends...
+- Chess and strategy games
 
 ### ✧ things i work with
 
