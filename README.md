@@ -12,7 +12,7 @@
 ### ✧ outside of work
 - Making little games in Go — [santa-claws](https://github.com/hoxhaava/santa-claws)
 - Pattern recognition is my thing. Repetition, not so much —> hence my love for automation.
-- Support main in League of Legends...
+- Support main in LoL...
 - Chess and strategy games
 
 ### ✧ things i work with
